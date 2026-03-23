@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DESKRIFT — Smart Desk Setup</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Syne:wght@400;600;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="particles"></canvas>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">DESKRIFT</div>
+  <ul class="nav-links">
+    <li><a href="#features">Features</a></li>
+    <li><a href="#ba">Compare</a></li>
+    <li><a href="#products">Products</a></li>
+  </ul>
+  <button class="nav-cta">Get the Setup →</button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+
+  <!-- Brand fade overlay -->
+  <div id="brand-center">
+    <span id="brand-word">DESKRIFT</span>
+  </div>
+
+  <div class="hero-inner">
+    <!-- LEFT: desk image with hotspots -->
+    <div class="hero-image-wrap" id="desk-showcase">
+      <img src="https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=900&q=85&auto=format&fit=crop" alt="Premium desk setup with RGB lighting and monitors" />
+      <div class="img-glow"></div>
+
+      <!-- Hotspots -->
+      <div class="hotspot" style="left:48%;top:72%">
+        <div class="tooltip">Mechanical RGB Keyboard <span>Cherry MX switches · Full RGB</span></div>
+      </div>
+      <div class="hotspot" style="left:45%;top:28%">
+        <div class="tooltip">4K UltraWide Display <span>34" · 144Hz · HDR600</span></div>
+      </div>
+      <div class="hotspot" style="left:78%;top:60%">
+        <div class="tooltip">Wireless Mouse <span>16,000 DPI · 70hr battery</span></div>
+      </div>
+      <div class="hotspot" style="left:18%;top:50%">
+        <div class="tooltip">RGB LED Strip <span>Smart sync · 16M colors</span></div>
+      </div>
+      <div class="hotspot" style="left:60%;top:78%">
+        <div class="tooltip">Desk Mat XL <span>900×400mm · anti-slip base</span></div>
+      </div>
+    </div>
+
+    <!-- RIGHT: copy -->
+    <div class="hero-copy">
+      <div class="hero-tag">✦ Next-Gen Workspace</div>
+      <h1 class="hero-h1">
+        Where <em>Performance</em><br>Meets <em>Aesthetic</em>
+      </h1>
+      <p class="hero-sub">
+        Curated desk setups engineered for creators, gamers, and deep-focus professionals. Every component chosen for flow, form, and function.
+      </p>
+      <div class="hero-actions">
+        <a href="#products" class="btn-primary">
+          Get the Setup <span>→</span>
+        </a>
+        <div class="social-proof">
+          <div class="avatars">
+            <span>JK</span><span>AL</span><span>RM</span><span>+</span>
+          </div>
+          <div class="proof-text">
+            <div class="stars">★★★★★</div>
+            <strong>4,800+</strong> setups shipped
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+  <div class="container">
+    <div class="features-header reveal">
+      <div class="section-label">Why Deskrift</div>
+      <h2 class="section-title">Every Detail. Designed.</h2>
+      <p class="section-sub">We obsess over the things you'll touch, see, and feel every single day.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feat-card" style="animation-delay:.0s">
+        <div class="feat-icon">🌈</div>
+        <h3>Smart Lighting</h3>
+        <p>Syncs with your ambient mood. Dynamic RGB glow that reacts to your workflow and time of day.</p>
+      </div>
+      <div class="feat-card" style="animation-delay:.1s">
+        <div class="feat-icon">⚡</div>
+        <h3>Wireless Desk</h3>
+        <p>Built-in Qi charging pad, cable management channels. Zero clutter. Full power.</p>
+      </div>
+      <div class="feat-card" style="animation-delay:.2s">
+        <div class="feat-icon">🧠</div>
+        <h3>Focus Mode</h3>
+        <p>Minimalist layout engineered to reduce distractions. Enter deep work in seconds.</p>
+      </div>
+      <div class="feat-card" style="animation-delay:.3s">
+        <div class="feat-icon">🎧</div>
+        <h3>Immersive Audio</h3>
+        <p>Hidden surround speakers embedded in the desk panel. Feel the sound, not the hardware.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BEFORE / AFTER -->
+<section id="ba">
+  <div class="container">
+    <div class="ba-header reveal">
+      <div class="section-label">The Transformation</div>
+      <h2 class="section-title">Before & After</h2>
+      <p class="section-sub" style="margin:0 auto">Drag the slider and witness the upgrade.</p>
+    </div>
+    <div class="ba-wrap reveal" id="ba-wrap">
+      <!-- BEFORE -->
+      <img class="ba-img" src="https://images.unsplash.com/photo-1547082299-de196ea013d6?w=900&q=80&auto=format&fit=crop" alt="Messy desk before" />
+      <div class="ba-label before"> ✓ After</div>
+
+      <!-- AFTER -->
+      <div class="ba-after" id="ba-after" style="clip-path: inset(0 50% 0 0)">
+        <img src="https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=900&q=85&auto=format&fit=crop" alt="Clean glowing desk after" />
+        <div class="ba-label after">✕ Before</div>
+      </div>
+
+      <!-- Slider handle -->
+      <div class="ba-slider-handle" id="ba-handle" style="left:50%">
+        <div class="handle-circle">⇔</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+  <div class="container">
+    <div class="products-header reveal">
+      <div class="section-label">The Collection</div>
+      <h2 class="section-title">Product Breakdown</h2>
+      <p class="section-sub" style="margin:0 auto">Handpicked components. Zero compromise.</p>
+    </div>
+    <div class="products-grid">
+      <div class="prod-card" style="animation-delay:.0s">
+        <div class="prod-image">⌨️</div>
+        <div class="prod-body">
+          <div class="prod-tag">Input</div>
+          <div class="prod-name">HyperX Alloy Origins</div>
+          <p class="prod-desc">Full RGB, compact TKL design, linear switches for silent precision typing.</p>
+          <div class="prod-price">$129</div>
+        </div>
+      </div>
+      <div class="prod-card" style="animation-delay:.1s">
+        <div class="prod-image">🖱️</div>
+        <div class="prod-body">
+          <div class="prod-tag">Input</div>
+          <div class="prod-name">Logitech G Pro X Superlight</div>
+          <p class="prod-desc">60g ultralight, HERO 25K sensor, zero compromise wireless performance.</p>
+          <div class="prod-price">$159</div>
+        </div>
+      </div>
+      <div class="prod-card" style="animation-delay:.2s">
+        <div class="prod-image">💡</div>
+        <div class="prod-body">
+          <div class="prod-tag">Lighting</div>
+          <div class="prod-name">Govee Monitor Light Bar</div>
+          <p class="prod-desc">Bias lighting with smart sync, no glare on screen, 16M color zones.</p>
+          <div class="prod-price">$79</div>
+        </div>
+      </div>
+      <div class="prod-card" style="animation-delay:.3s">
+        <div class="prod-image">🎮</div>
+        <div class="prod-body">
+          <div class="prod-tag">Surface</div>
+          <div class="prod-name">XL Desk Mat Pro</div>
+          <p class="prod-desc">900×400mm, premium stitched edge, RGB edge-lit with USB hub built in.</p>
+          <div class="prod-price">$59</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="container">
+    <div class="reveal">
+      <div class="glowline" style="margin: 0 auto 32px;"></div>
+      <h2>"Your desk defines<br><em>your focus.</em>"</h2>
+      <p>Stop settling for chaos. Build the setup that makes you want to sit down and create.</p>
+      <a href="#" class="btn-primary" style="display:inline-flex;font-size:1.1rem;padding:18px 44px;">
+        Get the Setup →
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">DESKRIFT</div>
+  <div>© 2025 Deskrift. All rights reserved.</div>
+  <div style="display:flex;gap:24px;">
+    <a href="#" style="color:var(--gray);text-decoration:none">Privacy</a>
+    <a href="#" style="color:var(--gray);text-decoration:none">Terms</a>
+    <a href="#" style="color:var(--gray);text-decoration:none">Contact</a>
+  </div>
+</footer>
+
+<script src="script.js">
+</script>
+</body>
+</html>
